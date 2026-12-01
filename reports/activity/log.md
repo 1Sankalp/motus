@@ -613,3 +613,4 @@
 - 2026-11-29 22:38 UTC — `repo-pulse` → `reports/activity/2026-11-29-slot4-20261129-223815.md`
 - 2026-11-30 14:01 UTC — `health-snapshot` → `reports/activity/2026-11-30-slot1-20261130-140142.md`
 - 2026-11-30 20:39 UTC — `dependency-fingerprint` → `reports/activity/2026-11-30-slot2-20261130-203928.md`
+- 2026-12-01 00:16 UTC — `source-stats` → `reports/activity/2026-12-01-slot3-20261201-001644.md`
